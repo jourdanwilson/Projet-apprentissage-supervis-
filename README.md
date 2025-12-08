@@ -18,7 +18,7 @@ Ce projet a pour but de classifier automatiquement les types de questions en fra
 
 ## **Distribution des étiquettes:**
 
-<img width="665" height="602" alt="image-3" src="https://github.com/user-attachments/assets/9daeb41f-43a9-4738-b7b2-5405388327c5" />
+
 
 
 Nous utilisons un corpus annoté (`corpus_simplifie_131025.xlsx`) fourni par Yeojun Yun (MoDyCo).
