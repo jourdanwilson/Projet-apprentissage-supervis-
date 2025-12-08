@@ -8,6 +8,14 @@ Objectif : entraîner et évaluer un modèle capable de prédir le type de quest
 
 Corpus annoté à partir du travail de Yeojun Yun (MoDyCo).
 
+-----
+
+Diaporama de présentation du projet : [ici](https://gamma.app/docs/Classification-des-Questions-Francaises-kgefpcir0ijhtvh?mode=doc)
+
+Rapport: [ici]()
+
+-----
+
 ## Equipe
 
 * Zijun YANG
@@ -16,7 +24,7 @@ Corpus annoté à partir du travail de Yeojun Yun (MoDyCo).
 
 ----
 
-Vous pouvez retrouvez [ici](https://github.com/jourdanwilson/Apprentissage_supervise/blob/jc_ds/doc/doc.md) plus d'informations concernant les fichiers inclus dans ce git (hors scripts).
+Vous pouvez retrouvez [ici](https://github.com/jourdanwilson/Apprentissage_supervise/blob/main/doc/doc.md) plus d'informations concernant les fichiers inclus dans ce git (hors scripts).
 
-Pour plus de détails concernant le mode de fonctionnement des scripts, veuillez-vous référer à [cette documentation](https://github.com/jourdanwilson/Apprentissage_supervise/blob/jc_ds/doc/doc_scripts.md).
+Pour plus de détails concernant le mode de fonctionnement des scripts, veuillez-vous référer à [cette documentation](https://github.com/jourdanwilson/Apprentissage_supervise/blob/main/doc/doc_scripts.md).
 
