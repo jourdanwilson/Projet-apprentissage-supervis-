@@ -12,7 +12,7 @@ Corpus annoté à partir du travail de Yeojun Yun (MoDyCo).
 
 Diaporama de présentation du projet : [ici](https://gamma.app/docs/Classification-des-Questions-Francaises-kgefpcir0ijhtvh?mode=doc)
 
-Rapport: [ici]()
+Rapport: [ici](https://github.com/jourdanwilson/Apprentissage_supervise/blob/main/doc/rapport_projet.pdf)
 
 -----
 
